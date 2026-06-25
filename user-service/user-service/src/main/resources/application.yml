@@ -1,0 +1,19 @@
+spring:
+    application:
+        name: user-service
+    datasource:
+        url: jdbc:mysql://localhost:3306/simpro
+        username: root
+        password: Sreeja@123
+        driver-class-name: com.mysql.cj.jdbc.Driver
+        
+    jpa:
+        hibernate:
+            ddl-auto: update
+        show-sql: true
+
+server:
+    port: 8081
+    
+    
+    
